@@ -1,0 +1,5 @@
+{
+  "name": "SystemSentinel",
+  "description": "A cyberpunk-styled real-time system resource monitor with AI-powered terminal log error analysis.",
+  "requestFramePermissions": []
+}
