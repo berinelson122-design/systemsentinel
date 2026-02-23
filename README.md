@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# PROTOCOL // SYSTEM_SENTINEL_v2
+**IDENTITY:** RESOURCE MONITOR & LOG EXORCIST  
+**HARDWARE:** OPTIMIZED FOR APPLE M2 SILICON  
+**STATUS:** ACTIVE OPERATIONS  
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+### [ MISSION_DIRECTIVE ]
+SystemSentinel is a brutalist command console built to bridge the gap between raw hardware telemetry and neural-net logic. It monitors system heat, CPU cycles, and memory allocation while providing a sandbox to debug corrupted terminal logs using the Gemini 1.5 Flash uplink.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1ZIswgpprJRMacCm2mqwlagdo2fARYOQ1
+This is not a "dashboard." It is a technical shield for the Architect's environment.
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+### [ TECHNICAL_SPEC ]
+- **CORE:** React 18 (Strict Mode) + Vite
+- **NEURAL_UPLINK:** Google Gemini 1.5 Flash API
+- **STATE_MANAGER:** Zustand v4 (Defragmented Store)
+- **VISUALS:** Brutalist CSS + Tailwind (Zero Bloat)
+- **OS_TARGET:** macOS Sequoia // Apple Silicon
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### [ MODULE_IDENTIFICATION ]
+1. **RESOURCE_GAUGES:** Real-time visualization of CPU, RAM, and Core Temperature. 
+2. **LOG_EXORCIST:** Direct text-injection port. Ingests corrupted logs; outputs root-cause analysis and raw fix-commands via LLM.
+3. **EVENT_HISTORIAN:** Persistent log of system state changes and successful exorcisms.
+4. **IDENTITY_WATERMARK:** Global identity verification for the Void Weaver persona.
+
+---
+
+### [ INITIALIZATION_SEQUENCE ]
+
+**1. DEPENDENCY_INJECTION**
+```bash
+npm install
